@@ -1,0 +1,9 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body { font-family: 'DM Sans', sans-serif; -webkit-font-smoothing: antialiased; }
+textarea, input, button { font-family: inherit; }
+textarea:focus, input:focus { border-color: #FF6B00 !important; }
+button:hover { opacity: 0.85; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #ddd; border-radius: 4px; }
